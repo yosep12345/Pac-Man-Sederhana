@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pac-Man Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-ghost"></i> Pac-Man Sederhana <i class="fas fa-cookie"></i></h1>
+        <div class="game-info">
+            <div class="score">Skor: <span id="score">0</span></div>
+            <button id="restartBtn"><i class="fas fa-redo-alt"></i> Restart</button>
+        </div>
+        <canvas id="gameCanvas" width="450" height="450"></canvas>
+        <div class="instructions">
+            Gunakan tombol panah (← ↑ → ↓) untuk bergerak. Makan semua titik untuk menang! Hindari hantu.
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
